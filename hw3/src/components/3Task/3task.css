@@ -1,0 +1,41 @@
+.friend-list {
+  margin: 20px auto;
+
+  padding: 0;
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-start;
+  align-items: center;
+  flex-direction: column;
+  gap: 25px;
+}
+
+.item {
+  width: 350px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  gap: 12px;
+  padding: 35px 50px;
+  background-color: #fffefe;
+  border: 2px solid #b9f6ff;
+  border-radius: 10px;
+}
+
+.status {
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.avatar {
+  border-radius: 8px;
+}
+
+.name {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 700;
+  color: #32566c;
+}

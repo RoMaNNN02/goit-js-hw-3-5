@@ -1,0 +1,32 @@
+.transaction-history {
+  width: 1000px;
+  margin: 30px auto;
+  border-collapse: collapse;
+  background-color: #fffefe;
+  border: 2px solid #b9f6ff;
+  border-radius: 10px;
+  overflow: hidden;
+  text-align: center;
+}
+
+.array {
+  background-color: #75edff;
+  color: #ffffff;
+  font-size: 17px;
+  font-weight: 700;
+}
+
+.type,
+.amount,
+.currency {
+  padding: 15px;
+  border: 1px solid #cacaca;
+}
+
+.transaction-type,
+.transaction-amount,
+.transaction-currency {
+  padding: 12px 15px;
+  border: 1px solid #cacaca;
+  color: #173a50;
+}
